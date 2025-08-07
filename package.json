@@ -1,0 +1,12 @@
+{
+  "name": "ai-sous-chef",
+  "version": "1.0.0",
+  "description": "An intelligent cooking assistant powered by the Google Gemini API. AI Sous-Chef helps you transform ingredients into delicious recipes, create personalized meal plans, and reduce food waste, all through an intuitive and beautiful interface.",
+  "scripts": {
+    "dev": "live-server"
+  },
+  "author": "Sergio Gomez Ortiz",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}

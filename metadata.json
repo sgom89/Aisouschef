@@ -1,0 +1,8 @@
+{
+  "name": "AI Sous Chef",
+  "description": "An AI-powered cooking assistant that generates personalized recipes based on your available ingredients, dietary needs, and skill level. It helps you reduce food waste and discover new culinary creations.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "prompt": ""
+}
